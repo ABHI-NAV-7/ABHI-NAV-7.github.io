@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+:HL["/_next/static/chunks/38b8gvrbg2e-j.css","style"]
+:HL["/kethaki/img/logo.png","image"]
+:HL["/rudra/img/logo.svg","image"]
+:HL["/abhinav/img/logo.png","image"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"wrap grid min-h-screen content-center py-16 font-[system-ui]","children":[["$","h1",null,{"className":"text-3xl","children":"This page does not exist. Choose a shop to carry on."}],["$","ul",null,{"className":"mt-8 border-t border-line","children":[["$","li","kethaki",{"children":["$","a",null,{"href":"/kethaki/","className":"flex items-center gap-6 border-b border-line py-6 hover:bg-soft","children":[["$","img",null,{"src":"/kethaki/img/logo.png","alt":"","className":"size-20 object-contain"}],["$","span",null,{"children":[["$","strong",null,{"className":"text-2xl","children":"Kethaki Traders"}],["$","span",null,{"className":"block text-mute","children":"Men's shirting, linen, suiting and TR fabric in rolls and thans."}]]}]]}]}],["$","li","rudra",{"children":["$","a",null,{"href":"/rudra/","className":"flex items-center gap-6 border-b border-line py-6 hover:bg-soft","children":[["$","img",null,{"src":"/rudra/img/logo.svg","alt":"","className":"size-20 object-contain"}],["$","span",null,{"children":[["$","strong",null,{"className":"text-2xl","children":"Rudra Agencies"}],["$","span",null,{"className":"block text-mute","children":"Distributor of Nrich water, Abhiruchi masalas, spice powders and pickles in Kukatpally, Hyderabad."}]]}]]}]}],["$","li","abhinav",{"children":["$","a",null,{"href":"/abhinav/","className":"flex items-center gap-6 border-b border-line py-6 hover:bg-soft","children":[["$","img",null,{"src":"/abhinav/img/logo.png","alt":"","className":"size-20 object-contain"}],["$","span",null,{"children":[["$","strong",null,{"className":"text-2xl","children":"Abhinav Enterprises"}],["$","span",null,{"className":"block text-mute","children":"Men's suiting, shirting, linen and TR fabric, wholesale and retail."}]]}]]}]}]]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/38b8gvrbg2e-j.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"wrap grid min-h-screen content-center py-16 font-[system-ui]","children":[["$","h1",null,{"className":"text-3xl","children":"This page does not exist. Choose a shop to carry on."}],["$","ul",null,{"className":"mt-8 border-t border-line","children":[["$","li","kethaki",{"children":["$","a",null,{"href":"/kethaki/","className":"flex items-center gap-6 border-b border-line py-6 hover:bg-soft","children":[["$","img",null,{"src":"/kethaki/img/logo.png","alt":"","className":"size-20 object-contain"}],["$","span",null,{"children":[["$","strong",null,{"className":"text-2xl","children":"Kethaki Traders"}],["$","span",null,{"className":"block text-mute","children":"Men's shirting, linen, suiting and TR fabric in rolls and thans."}]]}]]}]}],["$","li","rudra",{"children":["$","a",null,{"href":"/rudra/","className":"flex items-center gap-6 border-b border-line py-6 hover:bg-soft","children":[["$","img",null,{"src":"/rudra/img/logo.svg","alt":"","className":"size-20 object-contain"}],["$","span",null,{"children":[["$","strong",null,{"className":"text-2xl","children":"Rudra Agencies"}],["$","span",null,{"className":"block text-mute","children":"Distributor of Nrich water, Abhiruchi masalas, spice powders and pickles in Kukatpally, Hyderabad."}]]}]]}]}],["$","li","abhinav",{"children":["$","a",null,{"href":"/abhinav/","className":"flex items-center gap-6 border-b border-line py-6 hover:bg-soft","children":[["$","img",null,{"src":"/abhinav/img/logo.png","alt":"","className":"size-20 object-contain"}],["$","span",null,{"children":[["$","strong",null,{"className":"text-2xl","children":"Abhinav Enterprises"}],["$","span",null,{"className":"block text-mute","children":"Men's suiting, shirting, linen and TR fabric, wholesale and retail."}]]}]]}]}]]}]]}],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$6"}},"u":"$@14","b":"WLiTURjgwvIfr1Cp0QK-6"}
+d:null
+6:300
+14:true
+6:C
+8:"$undefined"
+5:"$undefined"
+13:"$undefined"
+e:"$undefined"

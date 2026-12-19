@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/38b8gvrbg2e-j.css","style"]
+:HL["/_next/static/chunks/07441s-km0fs8.css","style"]
+:HL["/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d236bb4c0caf68e4-s.p.14og3_uq6yls0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kethaki/img/logo.png","image"]
+:HL["/rudra/img/logo.svg","image"]
+:HL["/abhinav/img/logo.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"page","t":"oc","k":"wholesale","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"abhinav","h":262240,"c":"$Q2"}]]
+0:{"b":"WLiTURjgwvIfr1Cp0QK-6","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/38b8gvrbg2e-j.css","style"]
+:HL["/kethaki/img/logo.png","image"]
+:HL["/rudra/img/logo.svg","image"]
+:HL["/abhinav/img/logo.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"WLiTURjgwvIfr1Cp0QK-6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
